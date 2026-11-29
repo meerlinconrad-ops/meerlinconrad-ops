@@ -6,13 +6,14 @@ Building machine-checked security primitives that eliminate classic C/C++ vulner
 
 ---
 
-### Flagship Open-Source Projects (100% CI Verified, 0 `sorry`)
+### Flagship Open-Source Projects (100% CI Verified)
 
-| Project | Formal Verification (Lean 4) | Safe Rust & Live Demo |
+| Project | Focus | Highlights |
 |---|---|---|
-| 🌐 **[`verified-dns-rs`](https://github.com/meerlinconrad-ops/verified-dns-rs)** | 11 pure Lean 4 proofs eliminating DNS compression-pointer infinite loops (**CWE-835**) & OOB reads (**CWE-125**) | `#![forbid(unsafe_code)]` RFC 1035 parser + **[Live 18KB WASM Playground](https://meerlinconrad-ops.github.io/verified-dns-rs/)** |
-| 🔏 **[`verified-asn1-rs`](https://github.com/meerlinconrad-ops/verified-asn1-rs)** | 7 universal pure Lean 4 proofs eliminating **CWE-190** length overflow, **CWE-125** OOB reads & DER malleability | `#![forbid(unsafe_code)]` canonical ASN.1 DER TLV parser |
-| 🔐 **[`otp-verification`](https://github.com/meerlinconrad-ops/otp-verification)** | Lean 4 + Mathlib v4.35 proofs of Shannon Perfect Secrecy, Two-Time Pad attacks, Malleability & Encrypt-then-MAC | Affine single-use `OneTimeKey<L>` Rust crate + **[`v0.2.0` MLX LoRA Weights & 259-pair Verified Dataset](https://github.com/meerlinconrad-ops/otp-verification/releases/tag/v0.2.0)** |
+| 🛡️ **[`agent-audit`](https://github.com/meerlinconrad-ops/agent-audit)** | **AI Agent & MCP Security Scanner (Rust CLI)** | Zero-dependency `#![forbid(unsafe_code)]` binary auditing MCP configs, `SKILL.md` prompt injection / Unicode smuggling, leaked secrets & local AI ports (`11434`, `8080`, `5678`) with **SARIF 2.1.0** CI output |
+| 🌐 **[`verified-dns-rs`](https://github.com/meerlinconrad-ops/verified-dns-rs)** | **Formal Verification (Lean 4) + Rust/WASM** | 11 pure Lean 4 proofs eliminating DNS compression-pointer loops (**CWE-835**) & OOB reads (**CWE-125**) + **[Live 18KB WASM Playground](https://meerlinconrad-ops.github.io/verified-dns-rs/)** |
+| 🔏 **[`verified-asn1-rs`](https://github.com/meerlinconrad-ops/verified-asn1-rs)** | **Formal Verification (Lean 4) + Safe Rust** | 7 universal pure Lean 4 proofs eliminating **CWE-190** length overflow, **CWE-125** OOB reads & DER malleability |
+| 🔐 **[`otp-verification`](https://github.com/meerlinconrad-ops/otp-verification)** | **Lean 4 Crypto + MLX LoRA Flywheel** | Shannon Perfect Secrecy, Two-Time Pad & Encrypt-then-MAC proofs + **[`v0.2.0` MLX LoRA Weights & 259-pair Verified Dataset](https://github.com/meerlinconrad-ops/otp-verification/releases/tag/v0.2.0)** |
 
 ---
 
