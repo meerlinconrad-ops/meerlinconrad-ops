@@ -6,13 +6,14 @@ Building machine-checked security primitives that eliminate classic C/C++ vulner
 
 ---
 
-### Interactive Browser Security Playgrounds (Rust → WebAssembly)
+### Interactive Browser Security & Quant Playgrounds (Rust → WebAssembly)
 
 Try the compiled Rust engines directly in your browser (100% client-side, zero network calls):
 
-- 🛡️ **[`agent-audit` Live WASM Playground](https://meerlinconrad-ops.github.io/agent-audit/)** — Audit `SKILL.md`, `AGENTS.md`, `mcp.json`, and `.env` payloads for prompt injections, Unicode tag smuggling, leaked secrets, and SARIF 2.1.0 output
+- 🛡️ **[`agent-audit` Live WASM Playground](https://meerlinconrad-ops.github.io/agent-audit/)** — Audit `SKILL.md`, `AGENTS.md`, `mcp.json`, and `.env` payloads for prompt injections, Unicode tag & Trojan Source smuggling, leaked secrets, and SARIF 2.1.0 output
 - 🌐 **[`verified-dns-rs` Live WASM Playground](https://meerlinconrad-ops.github.io/verified-dns-rs/)** — Test RFC 1035 DNS compression-pointer loops (**CWE-835**) & OOB reads (**CWE-125**) side-by-side against legacy C
 - 🔏 **[`verified-asn1-rs` Live WASM Playground](https://meerlinconrad-ops.github.io/verified-asn1-rs/)** — Test X.509 / ASN.1 DER length overflows (**CWE-190**) & BER malleability side-by-side against legacy C
+- 📈 **[`quant-rs` Live WASM Backtester](https://meerlinconrad-ops.github.io/quant-rs/)** — Run deterministic crypto backtests (`EmaRsiTrigger` / `TrendFilteredTrigger`, stop-loss, Binance fees) with live SVG equity curves & GRPO/LoRA JSONL export
 
 ---
 
@@ -20,11 +21,11 @@ Try the compiled Rust engines directly in your browser (100% client-side, zero n
 
 | Project | Focus | Highlights |
 |---|---|---|
-| 🛡️ **[`agent-audit`](https://github.com/meerlinconrad-ops/agent-audit)** | **AI Agent & MCP Security Scanner (Rust CLI + GitHub Action)** | Zero-dependency `#![forbid(unsafe_code)]` binary (`v0.3.0` pre-built binaries, **[Reusable GitHub Action](https://github.com/meerlinconrad-ops/agent-audit/blob/main/action.yml)**, **SARIF 2.1.0**) + **[Live 60KB WASM Playground](https://meerlinconrad-ops.github.io/agent-audit/)** |
+| 🛡️ **[`agent-audit`](https://github.com/meerlinconrad-ops/agent-audit)** | **AI Agent & MCP Security Scanner (Rust CLI + GitHub Action)** | Zero-dependency `#![forbid(unsafe_code)]` binary (`v0.3.1` pre-built binaries, **[Reusable GitHub Action](https://github.com/meerlinconrad-ops/agent-audit/blob/main/action.yml)**, **SARIF 2.1.0**) + **[Live 60KB WASM Playground](https://meerlinconrad-ops.github.io/agent-audit/)** |
 | 🌐 **[`verified-dns-rs`](https://github.com/meerlinconrad-ops/verified-dns-rs)** | **Formal Verification (Lean 4) + Rust/WASM** | 11 pure Lean 4 proofs eliminating DNS compression-pointer loops (**CWE-835**) & OOB reads (**CWE-125**) + **[Live 18KB WASM Playground](https://meerlinconrad-ops.github.io/verified-dns-rs/)** |
 | 🔏 **[`verified-asn1-rs`](https://github.com/meerlinconrad-ops/verified-asn1-rs)** | **Formal Verification (Lean 4) + Rust/WASM** | 7 universal pure Lean 4 proofs eliminating **CWE-190** length overflow, **CWE-125** OOB reads & DER malleability + **[Live 17KB WASM Playground](https://meerlinconrad-ops.github.io/verified-asn1-rs/)** |
 | 🔐 **[`otp-verification`](https://github.com/meerlinconrad-ops/otp-verification)** | **Lean 4 Crypto + MLX LoRA Flywheel** | Shannon Perfect Secrecy, Two-Time Pad & Encrypt-then-MAC proofs + **[`v0.2.0` MLX LoRA Weights & 259-pair Verified Dataset](https://github.com/meerlinconrad-ops/otp-verification/releases/tag/v0.2.0)** |
-| 📈 **[`quant-rs`](https://github.com/meerlinconrad-ops/quant-rs)** | **Deterministic Backtester & Regime Bridge** | Zero-dependency `#![forbid(unsafe_code)]` `Strategy → Trigger → Action` engine with Binance fees/slippage, intrabar hard stop-loss & GRPO/LoRA trajectory export |
+| 📈 **[`quant-rs`](https://github.com/meerlinconrad-ops/quant-rs)** | **Deterministic Backtester & WASM Playground** | Zero-dependency `#![forbid(unsafe_code)]` `Strategy → Trigger → Action` engine with Binance fees/slippage, intrabar hard stop-loss, GRPO/LoRA trajectory export & **[Live 70KB WASM Backtester](https://meerlinconrad-ops.github.io/quant-rs/)** |
 
 ---
 
